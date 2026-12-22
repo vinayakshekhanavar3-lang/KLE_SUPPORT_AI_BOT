@@ -1,7 +1,7 @@
 
 const {Telegraf}=require('telegraf')
 const apicall=require('./gemini.js')
-require ('dotenve').config();
+require('dotenv').config();
 const bot=new Telegraf(process.env.BOTTOKEN)
 bot.start((ctx)=>{
     ctx.reply('hii i am a kle support bot')
